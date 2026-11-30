@@ -2,6 +2,8 @@
 
 純前端的分帳網頁，使用 React + Vite + Tailwind CSS v4 + Lucide Icons，資料存在瀏覽器 LocalStorage（key：`split-helper:v1`）。
 
+https://ggdada0412.github.io/split-helper/
+
 ## 開始使用
 
 ```bash
