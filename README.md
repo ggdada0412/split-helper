@@ -5,9 +5,9 @@
 | 項目 | 內容 |
 | --- | --- |
 | 專題題目 | 揪團分帳小幫手 |
-| 組別 | 第 ＿＿ 組 |
-| 組長姓名 | （請填寫） |
-| 組員姓名 | （請填寫）、（請填寫）、（請填寫） |
+| 組別 | 第 3 組 |
+| 組長姓名 | 黃威哲 |
+| 組員姓名 | 蕭惟中、余明諺、蔡其諺 |
 | 線上展示 | <https://ggdada0412.github.io/split-helper/> |
 | 原始碼 | <https://github.com/ggdada0412/split-helper> |
 | 相關文件 | [作業 3：需求分析與使用案例](./hw3.md)、[作業 4：UML 類別圖、循序圖與活動圖](./hw4.md) |
@@ -15,8 +15,6 @@
 ---
 
 純前端的分帳網頁，使用 React + Vite + Tailwind CSS v4 + Lucide Icons，資料存在瀏覽器 LocalStorage（key：`split-helper:v1`）。
-
-https://ggdada0412.github.io/split-helper/
 
 ## 開始使用
 
