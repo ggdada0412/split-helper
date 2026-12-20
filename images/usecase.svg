@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1060" viewBox="0 0 1260 1060" role="img" aria-labelledby="t d" font-family="'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif">
+<title id="t">使用案例圖：揪團分帳小幫手 v2</title>
+<desc id="d">使用者與 UC-1 至 UC-5 的使用案例圖，包含 include 與 extend 關係，以及 LocalStorage、剪貼簿、檔案系統三個外部參與者。</desc>
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.09"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+</defs>
+<rect x="0" y="0" width="1260" height="1060" rx="0" fill="#f1f5f9"/>
+<text x="30" y="38" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">使用案例圖（Use Case Diagram）</text>
+<text x="30" y="60" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">揪團分帳小幫手 v2　｜　實線＝參與者關聯　虛線箭頭＝«include»（必含）／«extend»（可選延伸，箭頭指向被延伸者）</text>
+<rect x="170" y="80" width="790" height="940" rx="24" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>
+<text x="192" y="110" font-size="14" font-weight="700" fill="#0f766e" text-anchor="start">系統邊界：揪團分帳小幫手（split-helper v2）</text>
+<circle cx="78" cy="483" r="13" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<line x1="78" y1="496" x2="78" y2="531" stroke="#0f172a" stroke-width="2"/>
+<line x1="56" y1="507" x2="100" y2="507" stroke="#0f172a" stroke-width="2"/>
+<line x1="78" y1="531" x2="60" y2="563" stroke="#0f172a" stroke-width="2"/>
+<line x1="78" y1="531" x2="96" y2="563" stroke="#0f172a" stroke-width="2"/>
+<text x="78" y="585" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">使用者</text>
+<text x="78" y="603" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">（揪團發起人）</text>
+<line x1="102" y1="523" x2="211" y2="230" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="463" y1="230" x2="592" y2="170" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="192" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="202" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="170" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="174" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">設定活動標題</text>
+<line x1="463" y1="230" x2="592" y2="210" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="212" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="222" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="210" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="214" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">新增成員（含別名記憶）</text>
+<line x1="463" y1="230" x2="592" y2="250" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="232" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="242" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="250" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="254" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">切換尾差規則、日夜與開發者模式</text>
+<line x1="592" y1="290" x2="463" y2="230" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="252" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="262" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="290" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="294" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">安全移除成員（analyzeMemberRemoval）</text>
+<ellipse cx="335" cy="230" rx="128" ry="36" fill="#0d9488" stroke="#0f766e" stroke-width="2"/>
+<text x="335" y="226" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">UC-1 管理活動成員</text>
+<text x="335" y="244" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">與全域設定</text>
+<line x1="102" y1="523" x2="211" y2="420" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="463" y1="420" x2="592" y2="360" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="382" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="392" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="360" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="364" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">選擇拆帳方式、付款人與分攤者</text>
+<line x1="592" y1="400" x2="463" y2="420" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="402" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="412" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="400" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="404" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">展開算式依據卡（ExplainCard）</text>
+<line x1="592" y1="440" x2="463" y2="420" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="422" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="432" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="440" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="444" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">編輯消費</text>
+<line x1="592" y1="480" x2="463" y2="420" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="442" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="452" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="480" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="484" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">刪除消費</text>
+<ellipse cx="335" cy="420" rx="128" ry="36" fill="#0d9488" stroke="#0f766e" stroke-width="2"/>
+<text x="335" y="416" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">UC-2 新增、編輯與</text>
+<text x="335" y="434" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">進階拆帳消費</text>
+<line x1="102" y1="523" x2="211" y2="630" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="463" y1="630" x2="592" y2="550" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="582" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="592" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="550" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="554" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">計算個人帳務（computeBalances）</text>
+<line x1="463" y1="630" x2="592" y2="590" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="602" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="612" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="590" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="594" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">產生最少轉帳（planTransfers）</text>
+<line x1="592" y1="630" x2="463" y2="630" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="622" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="632" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="630" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="634" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">標記已轉帳、確認收到、撤銷</text>
+<line x1="592" y1="670" x2="463" y2="630" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="642" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="652" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="670" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="674" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">複製 LINE 對帳文字</text>
+<line x1="592" y1="710" x2="463" y2="630" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="662" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="672" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="710" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="714" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">結算報表：匯出 CSV、列印 PDF</text>
+<ellipse cx="335" cy="630" rx="128" ry="36" fill="#0d9488" stroke="#0f766e" stroke-width="2"/>
+<text x="335" y="626" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">UC-3 計算最小轉帳結算、</text>
+<text x="335" y="644" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">還款追蹤與報表匯出</text>
+<line x1="102" y1="523" x2="211" y2="840" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="463" y1="840" x2="592" y2="780" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="498.4" y="802" width="58.19999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="812" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="770" cy="780" rx="178" ry="16" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="770" y="784" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">逐列檢查並建立待確認事項</text>
+<line x1="592" y1="820" x2="463" y2="840" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="822" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="832" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="820" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="824" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">處理待確認（修正、忽略、復原）</text>
+<line x1="592" y1="860" x2="463" y2="840" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="842" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="852" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="860" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="864" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">匯出與還原 JSON 備份</text>
+<line x1="592" y1="900" x2="463" y2="840" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="501.3" y="862" width="52.39999999999999" height="13" rx="3" fill="#fff"/>
+<text x="527.5" y="872" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">«extend»</text>
+<ellipse cx="770" cy="900" rx="178" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="770" y="904" font-size="11.5" font-weight="400" fill="#334155" text-anchor="middle">下載範例 CSV</text>
+<ellipse cx="335" cy="840" rx="128" ry="36" fill="#0d9488" stroke="#0f766e" stroke-width="2"/>
+<text x="335" y="836" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">UC-4 匯入 CSV 帳單、JSON</text>
+<text x="335" y="854" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">備份還原與待確認處理</text>
+<path d="M235.16 252.32 C 184 292.32, 184 972, 350 972" fill="none" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M235.16 442.32 C 184 482.32, 184 972, 350 972" fill="none" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M235.16 652.32 C 184 692.32, 184 972, 350 972" fill="none" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<path d="M235.16 862.32 C 184 902.32, 184 972, 350 972" fill="none" stroke="#0d9488" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<rect x="188" y="938" width="62" height="14" rx="3" fill="#fff"/>
+<text x="219" y="949" font-size="10" font-weight="600" fill="#0f766e" text-anchor="middle">«include»</text>
+<ellipse cx="565" cy="972" rx="215" ry="34" fill="#e6f7f5" stroke="#0d9488" stroke-width="2"/>
+<text x="565" y="969" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="middle">UC-5 資料儲存與</text>
+<text x="565" y="986" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="middle">v1→v2 版本遷移與損壞防護</text>
+<rect x="1020" y="938" width="200" height="68" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<text x="1120" y="958" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">«外部系統»</text>
+<text x="1120" y="977" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">瀏覽器 LocalStorage</text>
+<text x="1120" y="994" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">split-helper:v2</text>
+<line x1="780" y1="972" x2="1020" y2="972" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="1020" y="590" width="200" height="68" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<text x="1120" y="610" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">«外部系統»</text>
+<text x="1120" y="629" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">系統剪貼簿</text>
+<text x="1120" y="646" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">／LINE 群組</text>
+<line x1="948" y1="670" x2="1020" y2="642" stroke="#94a3b8" stroke-width="1.4"/>
+<rect x="1020" y="765" width="200" height="68" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<text x="1120" y="785" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">«外部系統»</text>
+<text x="1120" y="804" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">檔案系統與列印</text>
+<text x="1120" y="821" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">CSV／JSON／PDF</text>
+<line x1="948" y1="710" x2="1020" y2="785" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="948" y1="780" x2="1020" y2="805" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="948" y1="860" x2="1020" y2="815" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="948" y1="900" x2="1020" y2="825" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="170" y="1048" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">註：UC-1～UC-4 皆 «include» UC-5（每次狀態變更都由 useLocalStorage 寫入；啟動時由 readPersisted 讀取並遷移）。</text>
+</svg>

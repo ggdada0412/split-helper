@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1420" viewBox="0 0 1320 1420" role="img" aria-labelledby="t d" font-family="'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif">
+<title id="t">主畫面線框圖（兩欄）</title>
+<desc id="d">揪團分帳小幫手 v2 主畫面：左欄成員、消費表單與消費紀錄，右欄統計、轉帳建議與個人帳務；右上角為尾差規則、匯入備份、報表、開發者與夜間模式。</desc>
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.09"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+</defs>
+<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+<rect x="0" y="0" width="1320" height="1420" rx="0" fill="#f1f5f9"/>
+<rect x="30" y="28" width="48" height="48" rx="16" fill="#0f766e"/>
+<rect x="43" y="43" width="22" height="16" rx="4" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="92" y="44" font-size="11" font-weight="600" fill="#0f766e" text-anchor="start">揪團分帳小幫手</text>
+<text x="92" y="70" font-size="23" font-weight="700" fill="#0f172a" text-anchor="start">週末花蓮小旅行</text>
+<path d="M265 66 l1 -5 l8 -8 l4 4 l-8 8 z" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="80" cy="38" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="80" y="42.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="1250" y="36" width="40" height="36" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1270" y="58.32" font-size="12" font-weight="600" fill="#334155" text-anchor="middle"></text>
+<circle cx="1270" cy="54" r="7.5" fill="#475569"/>
+<circle cx="1273.5" cy="51" r="6.5" fill="#fff"/>
+<rect x="1178" y="36" width="62" height="36" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="1209" y="58.32" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">開發者</text>
+<rect x="1118" y="36" width="50" height="36" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1143" y="58.32" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">報表</text>
+<rect x="1022" y="36" width="86" height="36" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1065" y="58.32" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">匯入／備份</text>
+<rect x="868" y="36" width="144" height="36" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="940" y="58.32" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">尾差：名單靠前者 ▾</text>
+<circle cx="1010" cy="36" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1010" y="40.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="1106" cy="36" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1106" y="40.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<circle cx="1166" cy="36" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1166" y="40.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="1238" cy="36" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1238" y="40.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<circle cx="1288" cy="36" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1288" y="40.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<rect x="30" y="110" width="745" height="150" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="50" y="126" width="34" height="34" rx="11" fill="#e6f7f5"/>
+<circle cx="67" cy="143" r="6" fill="none" stroke="#0d9488" stroke-width="2"/>
+<text x="96" y="141" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">成員</text>
+<text x="96" y="156" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">共 4 人</text>
+<rect x="50" y="176" width="570" height="36" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="60" y="198.5" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="start">輸入姓名，按 Enter 新增</text>
+<rect x="632" y="176" width="122" height="36" rx="10" fill="#0d9488"/>
+<text x="693" y="198.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">新增</text>
+<rect x="50" y="222" width="87" height="30" rx="15" fill="#6366f1" opacity="0.13"/>
+<rect x="50" y="222" width="87" height="30" rx="15" fill="none" stroke="#6366f1" stroke-width="1"/>
+<circle cx="66" cy="237" r="11" fill="#6366f1"/>
+<text x="66" y="240.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="84" y="241.5" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">阿一</text>
+<text x="123" y="241.5" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">×</text>
+<rect x="145" y="222" width="87" height="30" rx="15" fill="#0ea5e9" opacity="0.13"/>
+<rect x="145" y="222" width="87" height="30" rx="15" fill="none" stroke="#0ea5e9" stroke-width="1"/>
+<circle cx="161" cy="237" r="11" fill="#0ea5e9"/>
+<text x="161" y="240.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="179" y="241.5" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">阿二</text>
+<text x="218" y="241.5" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">×</text>
+<rect x="240" y="222" width="87" height="30" rx="15" fill="#10b981" opacity="0.13"/>
+<rect x="240" y="222" width="87" height="30" rx="15" fill="none" stroke="#10b981" stroke-width="1"/>
+<circle cx="256" cy="237" r="11" fill="#10b981"/>
+<text x="256" y="240.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="274" y="241.5" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">阿三</text>
+<text x="313" y="241.5" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">×</text>
+<rect x="335" y="222" width="87" height="30" rx="15" fill="#f59e0b" opacity="0.13"/>
+<rect x="335" y="222" width="87" height="30" rx="15" fill="none" stroke="#f59e0b" stroke-width="1"/>
+<circle cx="351" cy="237" r="11" fill="#f59e0b"/>
+<text x="351" y="240.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="369" y="241.5" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="start">阿四</text>
+<text x="408" y="241.5" font-size="14" font-weight="400" fill="#64748b" text-anchor="middle">×</text>
+<circle cx="769" cy="116" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="769" y="120.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<rect x="30" y="280" width="745" height="470" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="50" y="296" width="34" height="34" rx="11" fill="#e6f7f5"/>
+<circle cx="67" cy="313" r="6" fill="none" stroke="#0d9488" stroke-width="2"/>
+<text x="96" y="311" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">新增消費</text>
+<text x="96" y="326" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">記錄每一筆花費</text>
+<text x="50" y="354" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">項目名稱</text>
+<rect x="50" y="362" width="410" height="34" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="60" y="383.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">火鍋</text>
+<text x="476" y="354" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">小計（元）</text>
+<rect x="476" y="362" width="278" height="34" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="744" y="383.5" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end">1,200</text>
+<text x="50" y="418" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">拆帳方式</text>
+<rect x="50" y="426" width="704" height="32" rx="10" fill="#f1f5f9"/>
+<rect x="53" y="429" width="232" height="26" rx="8" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="169" y="446" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="middle">平均分攤</text>
+<text x="402" y="446" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle">指定金額</text>
+<text x="636" y="446" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle">比例權重</text>
+<text x="50" y="484" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">付款人</text>
+<text x="754" y="484" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="end">改為多人墊付</text>
+<rect x="50" y="492" width="71" height="30" rx="15" fill="#0d9488"/>
+<circle cx="65" cy="507" r="11" fill="#6366f1"/>
+<text x="65" y="510.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="80" y="511.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="start">阿一</text>
+<rect x="129" y="492" width="71" height="30" rx="15" fill="#f1f5f9"/>
+<circle cx="144" cy="507" r="11" fill="#0ea5e9"/>
+<text x="144" y="510.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="159" y="511.5" font-size="12.5" font-weight="600" fill="#334155" text-anchor="start">阿二</text>
+<rect x="208" y="492" width="71" height="30" rx="15" fill="#f1f5f9"/>
+<circle cx="223" cy="507" r="11" fill="#10b981"/>
+<text x="223" y="510.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="238" y="511.5" font-size="12.5" font-weight="600" fill="#334155" text-anchor="start">阿三</text>
+<rect x="287" y="492" width="71" height="30" rx="15" fill="#f1f5f9"/>
+<circle cx="302" cy="507" r="11" fill="#f59e0b"/>
+<text x="302" y="510.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="317" y="511.5" font-size="12.5" font-weight="600" fill="#334155" text-anchor="start">阿四</text>
+<text x="50" y="546" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">分攤者（4/4）</text>
+<text x="754" y="546" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="end">取消全選</text>
+<rect x="50" y="554" width="99" height="28" rx="14" fill="#e6f7f5" stroke="#5eead4" stroke-width="1"/>
+<circle cx="64" cy="568" r="10" fill="#6366f1"/>
+<text x="64" y="571.6" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="78" y="572.5" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="start">阿一</text>
+<text x="139" y="572.5" font-size="11" font-weight="700" fill="#115e59" text-anchor="end">$330</text>
+<rect x="157" y="554" width="99" height="28" rx="14" fill="#e6f7f5" stroke="#5eead4" stroke-width="1"/>
+<circle cx="171" cy="568" r="10" fill="#0ea5e9"/>
+<text x="171" y="571.6" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="185" y="572.5" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="start">阿二</text>
+<text x="246" y="572.5" font-size="11" font-weight="700" fill="#115e59" text-anchor="end">$330</text>
+<rect x="264" y="554" width="99" height="28" rx="14" fill="#e6f7f5" stroke="#5eead4" stroke-width="1"/>
+<circle cx="278" cy="568" r="10" fill="#10b981"/>
+<text x="278" y="571.6" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="292" y="572.5" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="start">阿三</text>
+<text x="353" y="572.5" font-size="11" font-weight="700" fill="#115e59" text-anchor="end">$330</text>
+<rect x="371" y="554" width="99" height="28" rx="14" fill="#e6f7f5" stroke="#5eead4" stroke-width="1"/>
+<circle cx="385" cy="568" r="10" fill="#f59e0b"/>
+<text x="385" y="571.6" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="399" y="572.5" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="start">阿四</text>
+<text x="460" y="572.5" font-size="11" font-weight="700" fill="#115e59" text-anchor="end">$330</text>
+<text x="50" y="612" font-size="11.5" font-weight="600" fill="#64748b" text-anchor="start">▾ 服務費／折扣／備註（選填）</text>
+<circle cx="254" cy="608" r="3.5" fill="#0d9488"/>
+<rect x="50" y="624" width="704" height="50" rx="16" fill="#e6f7f5"/>
+<text x="68" y="646" font-size="12.5" font-weight="400" fill="#0f766e" text-anchor="start">含費折後總額</text>
+<text x="736" y="648" font-size="19" font-weight="700" fill="#0f766e" text-anchor="end">$1,320</text>
+<text x="68" y="665" font-size="10.5" font-weight="400" fill="#0d9488" text-anchor="start">小計 $1,200 + 服務費 $120 − 折扣 $0　共 4 人分攤</text>
+<rect x="50" y="688" width="704" height="40" rx="10" fill="#0d9488"/>
+<text x="402" y="712.68" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">＋ 新增消費</text>
+<circle cx="769" cy="286" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="769" y="290.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<rect x="30" y="770" width="745" height="292" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="50" y="786" width="34" height="34" rx="11" fill="#e6f7f5"/>
+<circle cx="67" cy="803" r="6" fill="none" stroke="#0d9488" stroke-width="2"/>
+<text x="96" y="801" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">消費紀錄</text>
+<text x="96" y="816" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">共 3 筆</text>
+<circle cx="769" cy="776" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="769" y="780.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<circle cx="72" cy="864" r="18" fill="#10b981"/>
+<text x="72" y="870.48" font-size="18.900000000000002" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="102" y="858" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">民宿</text>
+<text x="670" y="858" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">$3,000</text>
+<text x="102" y="876" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">2 人共同墊付 付款・全員分攤</text>
+<rect x="102" y="884" width="56" height="18" rx="9" fill="#e6f7f5"/>
+<text x="130" y="896.5" font-size="10.5" font-weight="600" fill="#0f766e" text-anchor="middle">比例權重</text>
+<path d="M687 858 L692 863 L697 858" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M712 865 l1 -5 l7 -7 l4 4 l-7 7 z" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M737 856 h10 M739 856 v9 h6 v-9 M741 853 h2" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="50" y1="904" x2="755" y2="904" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="72" cy="936" r="18" fill="#0ea5e9"/>
+<text x="72" y="942.48" font-size="18.900000000000002" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="102" y="930" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">計程車</text>
+<text x="670" y="930" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">$350</text>
+<text x="102" y="948" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">阿二 付款・3 人分攤</text>
+<path d="M687 930 L692 935 L697 930" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M712 937 l1 -5 l7 -7 l4 4 l-7 7 z" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M737 928 h10 M739 928 v9 h6 v-9 M741 925 h2" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="50" y1="976" x2="755" y2="976" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="72" cy="1008" r="18" fill="#6366f1"/>
+<text x="72" y="1014.48" font-size="18.900000000000002" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="102" y="1002" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">火鍋</text>
+<text x="670" y="1002" font-size="14" font-weight="700" fill="#0f172a" text-anchor="end">$1,320</text>
+<text x="102" y="1020" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">阿一 付款・全員分攤</text>
+<rect x="102" y="1028" width="70" height="18" rx="9" fill="#f1f5f9"/>
+<text x="137" y="1040.5" font-size="10.5" font-weight="600" fill="#475569" text-anchor="middle">服務費 10%</text>
+<path d="M687 1002 L692 1007 L697 1002" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M712 1009 l1 -5 l7 -7 l4 4 l-7 7 z" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M737 1000 h10 M739 1000 v9 h6 v-9 M741 997 h2" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="799" y="110" width="491" height="112" rx="26" fill="url(#g1)" filter="url(#sh)"/>
+<text x="823" y="140" font-size="12" font-weight="400" fill="#ccfbf1" text-anchor="start">活動總花費（含服務費、折扣後）</text>
+<text x="823" y="190" font-size="38" font-weight="700" fill="#fff" text-anchor="start">$4,670</text>
+<rect x="799" y="238" width="238" height="82" rx="22" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="819" y="264" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">消費筆數</text>
+<text x="819" y="300" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">3</text>
+<rect x="1052" y="238" width="238" height="82" rx="22" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="1072" y="264" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">平均每人花費</text>
+<text x="1072" y="300" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">$1,167.5</text>
+<circle cx="1284" cy="116" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1284" y="120.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<rect x="799" y="340" width="491" height="452" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="819" y="356" width="34" height="34" rx="11" fill="#e6f7f5"/>
+<circle cx="836" cy="373" r="6" fill="none" stroke="#0d9488" stroke-width="2"/>
+<text x="865" y="371" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">轉帳建議</text>
+<text x="865" y="386" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">最少只要 2 筆轉帳（已扣除確認收到的還款）</text>
+<circle cx="1284" cy="346" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1284" y="350.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<rect x="819" y="404" width="451" height="90" rx="16" fill="#f8fafc"/>
+<circle cx="843" cy="430" r="11" fill="#f59e0b"/>
+<text x="843" y="433.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="861" y="435" font-size="13" font-weight="600" fill="#e0503f" text-anchor="start">阿四</text>
+<text x="1044.5" y="429" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">$330</text>
+<line x1="1024.5" y1="440" x2="1064.5" y2="440" stroke="#0d9488" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1228" y="435" font-size="13" font-weight="600" fill="#0f766e" text-anchor="end">阿一</text>
+<circle cx="1246" cy="430" r="11" fill="#6366f1"/>
+<text x="1246" y="433.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<rect x="1184" y="456" width="72" height="28" rx="10" fill="#0d9488"/>
+<text x="1220" y="474.14" font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle">確認收到</text>
+<rect x="1127" y="456" width="49" height="28" rx="10" fill="#fff" stroke="#fecdd3" stroke-width="1"/>
+<text x="1151.5" y="474.14" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="middle">撤銷</text>
+<rect x="986" y="461" width="131" height="18" rx="9" fill="#fef3c7"/>
+<text x="1051.5" y="473.5" font-size="10.5" font-weight="600" fill="#92400e" text-anchor="middle">待 阿一 確認收到 $330</text>
+<rect x="819" y="504" width="451" height="90" rx="16" fill="#f8fafc"/>
+<circle cx="843" cy="530" r="11" fill="#0ea5e9"/>
+<text x="843" y="533.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="861" y="535" font-size="13" font-weight="600" fill="#e0503f" text-anchor="start">阿二</text>
+<text x="1044.5" y="529" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">$43.33</text>
+<line x1="1024.5" y1="540" x2="1064.5" y2="540" stroke="#0d9488" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="1228" y="535" font-size="13" font-weight="600" fill="#0f766e" text-anchor="end">阿一</text>
+<circle cx="1246" cy="530" r="11" fill="#6366f1"/>
+<text x="1246" y="533.96" font-size="11.55" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<rect x="1172" y="556" width="84" height="28" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="1214" y="574.14" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="middle">標記已轉帳</text>
+<text x="819" y="616" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">還款紀錄（2）</text>
+<rect x="819" y="624" width="451" height="28" rx="10" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="831" y="642" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">阿二 → 阿三　$553.34　2026/05/01 12:50</text>
+<rect x="1161" y="629" width="67" height="18" rx="9" fill="#e6f7f5"/>
+<text x="1194.5" y="641.5" font-size="10.5" font-weight="600" fill="#0f766e" text-anchor="middle">已確認收到</text>
+<text x="1260" y="642" font-size="10.5" font-weight="600" fill="#e11d48" text-anchor="end">撤銷</text>
+<rect x="819" y="658" width="451" height="28" rx="10" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="831" y="676" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">阿四 → 阿一　$330　2026/05/01 12:58</text>
+<rect x="1182" y="663" width="46" height="18" rx="9" fill="#fef3c7"/>
+<text x="1205" y="675.5" font-size="10.5" font-weight="600" fill="#92400e" text-anchor="middle">待確認</text>
+<text x="1260" y="676" font-size="10.5" font-weight="600" fill="#e11d48" text-anchor="end">撤銷</text>
+<rect x="819" y="704" width="215" height="40" rx="10" fill="#0d9488"/>
+<text x="926.5" y="728.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">複製對帳文字</text>
+<rect x="1055" y="704" width="215" height="40" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="1162.5" y="728.5" font-size="12.5" font-weight="600" fill="#0f766e" text-anchor="middle">結算報表</text>
+<circle cx="1284" cy="700" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1284" y="704.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<text x="819" y="772" font-size="10.5" font-weight="400" fill="#94a3b8" text-anchor="start">桌機版此欄固定在視窗右側（sticky），手機版改為單欄堆疊</text>
+<rect x="799" y="812" width="491" height="330" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="819" y="828" width="34" height="34" rx="11" fill="#e6f7f5"/>
+<circle cx="836" cy="845" r="6" fill="none" stroke="#0d9488" stroke-width="2"/>
+<text x="865" y="843" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">個人帳務</text>
+<text x="865" y="858" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">墊付 − 應分攤 ± 已確認還款；正數＝應收、負數＝應付</text>
+<circle cx="1284" cy="818" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1284" y="822.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<rect x="819" y="876" width="451" height="56" rx="16" fill="#f8fafc"/>
+<circle cx="843" cy="904" r="14" fill="#6366f1"/>
+<text x="843" y="909.04" font-size="14.700000000000001" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="867" y="896" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">阿一</text>
+<text x="867" y="912" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">墊付 $1,320・應分攤 $946.67</text>
+<rect x="1162" y="885" width="100" height="38" rx="12" fill="#e6f7f5"/>
+<text x="1212" y="900" font-size="9.5" font-weight="600" fill="#0f766e" text-anchor="middle">應收</text>
+<text x="1212" y="916" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">+$373.33</text>
+<rect x="819" y="940" width="451" height="56" rx="16" fill="#f8fafc"/>
+<circle cx="843" cy="968" r="14" fill="#0ea5e9"/>
+<text x="843" y="973.04" font-size="14.700000000000001" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="867" y="960" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">阿二</text>
+<text x="867" y="976" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">墊付 $350・應分攤 $946.67</text>
+<text x="867" y="990" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">已還款：付出 $553.34・收到 $0</text>
+<rect x="1162" y="949" width="100" height="38" rx="12" fill="#fff4f2"/>
+<text x="1212" y="964" font-size="9.5" font-weight="600" fill="#e0503f" text-anchor="middle">應付</text>
+<text x="1212" y="980" font-size="13" font-weight="700" fill="#e0503f" text-anchor="middle">-$43.33</text>
+<rect x="819" y="1004" width="451" height="56" rx="16" fill="#f8fafc"/>
+<circle cx="843" cy="1032" r="14" fill="#10b981"/>
+<text x="843" y="1037.04" font-size="14.700000000000001" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="867" y="1024" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">阿三</text>
+<text x="867" y="1040" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">墊付 $2,000・應分攤 $1,446.66</text>
+<text x="867" y="1054" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">已還款：付出 $0・收到 $553.34</text>
+<rect x="1162" y="1013" width="100" height="38" rx="12" fill="#f1f5f9"/>
+<text x="1212" y="1028" font-size="9.5" font-weight="600" fill="#64748b" text-anchor="middle">已結清</text>
+<text x="1212" y="1044" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">$0</text>
+<rect x="819" y="1068" width="451" height="56" rx="16" fill="#f8fafc"/>
+<circle cx="843" cy="1096" r="14" fill="#f59e0b"/>
+<text x="843" y="1101.04" font-size="14.700000000000001" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="867" y="1088" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">阿四</text>
+<text x="867" y="1104" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">墊付 $1,000・應分攤 $1,330</text>
+<rect x="1162" y="1077" width="100" height="38" rx="12" fill="#fff4f2"/>
+<text x="1212" y="1092" font-size="9.5" font-weight="600" fill="#e0503f" text-anchor="middle">應付</text>
+<text x="1212" y="1108" font-size="13" font-weight="700" fill="#e0503f" text-anchor="middle">-$330</text>
+<text x="30" y="1180" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">紅點說明</text>
+<circle cx="41" cy="1202" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1206.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="60" y="1206" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">活動標題：點擊即可編輯（≤ 40 字，清空會還原為「我的揪團活動」）</text>
+<circle cx="41" cy="1226" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1230.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="60" y="1230" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">尾差規則：名單靠前者／主要墊付人吸收／分攤金額最大者吸收</text>
+<circle cx="41" cy="1250" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1254.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="60" y="1254" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">匯入／備份：CSV 帳單匯入、JSON 備份與還原</text>
+<circle cx="41" cy="1274" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1278.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="60" y="1278" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">報表：開啟時依最新資料即時重算的結算報表</text>
+<circle cx="41" cy="1298" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1302.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="60" y="1302" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">開發者模式：顯示整數分、未四捨五入比例、尾差調整與演算法</text>
+<circle cx="41" cy="1322" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1326.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="60" y="1326" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">日間／夜間模式切換（html.dark，存入 settings.theme）</text>
+<circle cx="41" cy="1346" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1350.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="60" y="1350" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">成員卡：新增成員；移除前先用 analyzeMemberRemoval 分析影響</text>
+<circle cx="681" cy="1202" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="681" y="1206.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="700" y="1206" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">新增消費表單：拆帳方式分頁、多人墊付、服務費／折扣、即時試算</text>
+<circle cx="681" cy="1226" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="681" y="1230.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<text x="700" y="1230" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">消費紀錄：可展開算式依據卡，也可編輯、刪除；資料不完整會標示「未計入結算」</text>
+<circle cx="681" cy="1250" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="681" y="1254.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<text x="700" y="1254" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">統計：總花費（含費折後）、筆數、平均每人花費</text>
+<circle cx="681" cy="1274" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="681" y="1278.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<text x="700" y="1278" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">轉帳建議：標記已轉帳 → 確認收到（或撤銷），確認後才會從淨額扣除</text>
+<circle cx="681" cy="1298" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="681" y="1302.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<text x="700" y="1302" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">複製 LINE 對帳文字／開啟結算報表</text>
+<circle cx="681" cy="1322" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="681" y="1326.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<text x="700" y="1326" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">個人帳務：墊付、應分攤、已確認還款與淨額</text>
+</svg>

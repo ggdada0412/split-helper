@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1369" viewBox="0 0 1460 1369" role="img" aria-labelledby="t d" font-family="'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif">
+<title id="t">匯出 CSV 欄位結構圖</title>
+<desc id="d">結算報表匯出的 CSV 檔案結構：UTF-8 BOM、CRLF 換行，依序為摘要列、每人明細、建議轉帳、消費明細與還款紀錄五個區塊。內容由 buildCsv 的實際輸出繪製。</desc>
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.09"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+</defs>
+<rect x="0" y="0" width="1460" height="1369" rx="0" fill="#f1f5f9"/>
+<text x="30" y="38" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">匯出 CSV 欄位結構（buildCsv）</text>
+<text x="30" y="60" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">下圖內容直接取自程式實際輸出的示範資料；區塊之間以空白列分隔，每個區塊的第一列是區塊標題。</text>
+<rect x="30" y="84" width="342.5" height="108" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="46" y="110" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">檔名</text>
+<text x="46" y="134" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">結算結果_YYYYMMDD_HHMM.csv</text>
+<text x="46" y="176" font-size="10" font-weight="400" fill="#64748b" text-anchor="start">例：結算結果_20260501_1430.csv</text>
+<rect x="382.5" y="84" width="342.5" height="108" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="398.5" y="110" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">編碼</text>
+<text x="398.5" y="134" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">UTF-8 with BOM</text>
+<text x="398.5" y="176" font-size="10" font-weight="400" fill="#64748b" text-anchor="start">檔頭 \uFEFF（EF BB BF），Excel 才不會亂碼</text>
+<rect x="735" y="84" width="342.5" height="108" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="751" y="110" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">換行與引號</text>
+<text x="751" y="134" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">CRLF；逗號、引號、換行以 &quot;…&quot; 包起來</text>
+<text x="751" y="176" font-size="10" font-weight="400" fill="#64748b" text-anchor="start">引號寫成 &quot;&quot;</text>
+<rect x="1087.5" y="84" width="342.5" height="108" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="1103.5" y="110" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">公式防護</text>
+<text x="1103.5" y="134" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">文字欄開頭為 = + - @ 時加上 '</text>
+<text x="1103.5" y="176" font-size="10" font-weight="400" fill="#64748b" text-anchor="start">避免匯入 Excel 後被當成公式執行</text>
+<circle cx="36" cy="90" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="36" y="94.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="30" y="230" width="1390" height="28" rx="0" fill="#e2e8f0"/>
+<text x="119" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">A</text>
+<text x="228" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">B</text>
+<text x="328" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">C</text>
+<text x="428" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">D</text>
+<text x="534" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">E</text>
+<text x="640" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">F</text>
+<text x="765" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">G</text>
+<text x="915" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">H</text>
+<text x="1100" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">I</text>
+<text x="1260" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">J</text>
+<text x="1365" y="249" font-size="11" font-weight="700" fill="#64748b" text-anchor="middle">K</text>
+<rect x="30" y="258" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="275.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">1</text>
+<rect x="60" y="258" width="118" height="27" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="275.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">結算結果</text>
+<rect x="178" y="258" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="275.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">週末花蓮小旅行</text>
+<rect x="278" y="258" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="378" y="258" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="258" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="258" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="258" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="258" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="258" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="258" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="258" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="285" width="30" height="42" rx="0" fill="#e2e8f0"/>
+<text x="45" y="310" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">2</text>
+<rect x="60" y="285" width="118" height="42" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="310" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">重算時間</text>
+<rect x="178" y="285" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="302.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="186" dy="0">2026/05/01 14:</tspan><tspan x="186" dy="15">30</tspan></text>
+<rect x="278" y="285" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="378" y="285" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="285" width="112" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="285" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="285" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="285" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="285" width="220" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="285" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="285" width="110" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="327" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="344.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">3</text>
+<rect x="60" y="327" width="118" height="27" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="344.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">總花費</text>
+<rect x="178" y="327" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="344.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">4670.00</text>
+<rect x="278" y="327" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="378" y="327" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="327" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="327" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="327" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="327" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="327" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="327" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="327" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="354" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="371.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">4</text>
+<rect x="60" y="354" width="118" height="27" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="371.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">消費筆數</text>
+<rect x="178" y="354" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="371.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">3</text>
+<rect x="278" y="354" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="286" y="371.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">未計入 0 筆</text>
+<rect x="378" y="354" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="354" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="354" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="354" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="354" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="354" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="354" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="354" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="381" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="398.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">5</text>
+<rect x="60" y="381" width="118" height="27" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="398.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">尾差規則</text>
+<rect x="178" y="381" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="398.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">名單靠前者</text>
+<rect x="278" y="381" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="378" y="381" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="381" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="381" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="381" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="381" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="381" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="381" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="381" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="408" width="30" height="57" rx="0" fill="#e2e8f0"/>
+<text x="45" y="440.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">6</text>
+<rect x="60" y="408" width="118" height="57" rx="0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="440.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">轉帳演算法</text>
+<rect x="178" y="408" width="100" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="425.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="186" dy="0">精確演算法（DP，</tspan><tspan x="186" dy="15">保證筆數最少；3 </tspan><tspan x="186" dy="15">人有未結清餘額）</tspan></text>
+<rect x="278" y="408" width="100" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="378" y="408" width="100" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="408" width="112" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="408" width="100" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="408" width="150" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="408" width="150" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="408" width="220" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="408" width="100" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="408" width="110" height="57" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="465" width="30" height="14" rx="0" fill="#e2e8f0"/>
+<text x="45" y="476" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">7</text>
+<rect x="60" y="465" width="1360" height="14" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="30" y="479" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="496.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">8</text>
+<rect x="60" y="479" width="1360" height="27" rx="0" fill="#e6f7f5" stroke="#99e0d6" stroke-width="1"/>
+<text x="70" y="497" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">每人明細</text>
+<rect x="30" y="506" width="30" height="42" rx="0" fill="#e2e8f0"/>
+<text x="45" y="531" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">9</text>
+<rect x="60" y="506" width="118" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="531" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">成員</text>
+<rect x="178" y="506" width="100" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="531" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">墊付</text>
+<rect x="278" y="506" width="100" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="286" y="531" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">應分攤</text>
+<rect x="378" y="506" width="100" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="386" y="531" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">已付出還款</text>
+<rect x="478" y="506" width="112" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="486" y="531" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">已收到還款</text>
+<rect x="590" y="506" width="100" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="598" y="523.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="598" dy="0">淨額（正=應收，</tspan><tspan x="598" dy="15">負=應付）</tspan></text>
+<rect x="690" y="506" width="150" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="506" width="150" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="506" width="220" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="506" width="100" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="506" width="110" height="42" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="548" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="565.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">10</text>
+<rect x="60" y="548" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="565.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一</text>
+<rect x="178" y="548" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="565.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">1320.00</text>
+<rect x="278" y="548" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="565.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">946.67</text>
+<rect x="378" y="548" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="565.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="478" y="548" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="565.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="590" y="548" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="682" y="565.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">373.33</text>
+<rect x="690" y="548" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="548" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="548" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="548" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="548" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="575" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="592.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">11</text>
+<rect x="60" y="575" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="592.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿二</text>
+<rect x="178" y="575" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="592.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">350.00</text>
+<rect x="278" y="575" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="592.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">946.67</text>
+<rect x="378" y="575" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="592.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">553.34</text>
+<rect x="478" y="575" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="592.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="590" y="575" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="682" y="592.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">-43.33</text>
+<rect x="690" y="575" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="575" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="575" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="575" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="575" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="602" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="619.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">12</text>
+<rect x="60" y="602" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="619.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿三</text>
+<rect x="178" y="602" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="619.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">2000.00</text>
+<rect x="278" y="602" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="619.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">1446.66</text>
+<rect x="378" y="602" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="619.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="478" y="602" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="619.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">553.34</text>
+<rect x="590" y="602" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="682" y="619.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="690" y="602" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="602" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="602" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="602" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="602" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="629" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="646.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">13</text>
+<rect x="60" y="629" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="646.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿四</text>
+<rect x="178" y="629" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="646.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">1000.00</text>
+<rect x="278" y="629" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="646.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">1330.00</text>
+<rect x="378" y="629" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="646.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="478" y="629" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="646.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="590" y="629" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="682" y="646.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">-330.00</text>
+<rect x="690" y="629" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="629" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="629" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="629" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="629" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="656" width="30" height="14" rx="0" fill="#e2e8f0"/>
+<text x="45" y="667" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">14</text>
+<rect x="60" y="656" width="1360" height="14" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="30" y="670" width="30" height="42" rx="0" fill="#e2e8f0"/>
+<text x="45" y="695" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">15</text>
+<rect x="60" y="670" width="1360" height="42" rx="0" fill="#e6f7f5" stroke="#99e0d6" stroke-width="1"/>
+<text x="70" y="695.5" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">建議轉帳（扣除已確認還款後）</text>
+<rect x="30" y="712" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="729.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">16</text>
+<rect x="60" y="712" width="118" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="729.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">付款人</text>
+<rect x="178" y="712" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="729.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">收款人</text>
+<rect x="278" y="712" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="286" y="729.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">金額</text>
+<rect x="378" y="712" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="712" width="112" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="712" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="712" width="150" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="712" width="150" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="712" width="220" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="712" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="712" width="110" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="739" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="756.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">17</text>
+<rect x="60" y="739" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="756.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿四</text>
+<rect x="178" y="739" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="756.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一</text>
+<rect x="278" y="739" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="756.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">330.00</text>
+<rect x="378" y="739" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="739" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="739" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="739" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="739" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="739" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="739" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="739" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="766" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="783.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">18</text>
+<rect x="60" y="766" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="783.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿二</text>
+<rect x="178" y="766" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="783.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一</text>
+<rect x="278" y="766" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="783.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">43.33</text>
+<rect x="378" y="766" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="478" y="766" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="590" y="766" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="766" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="766" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="766" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="766" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="766" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="793" width="30" height="14" rx="0" fill="#e2e8f0"/>
+<text x="45" y="804" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">19</text>
+<rect x="60" y="793" width="1360" height="14" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="30" y="807" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="824.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">20</text>
+<rect x="60" y="807" width="1360" height="27" rx="0" fill="#e6f7f5" stroke="#99e0d6" stroke-width="1"/>
+<text x="70" y="825" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">消費明細</text>
+<rect x="30" y="834" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="851.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">21</text>
+<rect x="60" y="834" width="118" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">品項</text>
+<rect x="178" y="834" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">小計</text>
+<rect x="278" y="834" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="286" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">服務費</text>
+<rect x="378" y="834" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="386" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">折扣</text>
+<rect x="478" y="834" width="112" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="486" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">含費折後總額</text>
+<rect x="590" y="834" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="598" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">拆帳模式</text>
+<rect x="690" y="834" width="150" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="698" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">付款人</text>
+<rect x="840" y="834" width="150" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="848" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">參與者</text>
+<rect x="990" y="834" width="220" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="998" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">分攤金額</text>
+<rect x="1210" y="834" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="1218" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">備註</text>
+<rect x="1310" y="834" width="110" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="1318" y="851.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">狀態</text>
+<rect x="30" y="861" width="30" height="42" rx="0" fill="#e2e8f0"/>
+<text x="45" y="886" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">22</text>
+<rect x="60" y="861" width="118" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">火鍋</text>
+<rect x="178" y="861" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">1200.00</text>
+<rect x="278" y="861" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">120.00</text>
+<rect x="378" y="861" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="478" y="861" width="112" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">1320.00</text>
+<rect x="590" y="861" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="598" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">平均分攤</text>
+<rect x="690" y="861" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="698" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一 1320.00</text>
+<rect x="840" y="861" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="848" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一、阿二、阿三、阿四</text>
+<rect x="990" y="861" width="220" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="998" y="878.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="998" dy="0">阿一 330.00、阿二 330.00、阿三 330.0</tspan><tspan x="998" dy="15">0、阿四 330.00</tspan></text>
+<rect x="1210" y="861" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="1218" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">含飲料</text>
+<rect x="1310" y="861" width="110" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="1318" y="886" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">正常</text>
+<rect x="30" y="903" width="30" height="42" rx="0" fill="#e2e8f0"/>
+<text x="45" y="928" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">23</text>
+<rect x="60" y="903" width="118" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">計程車</text>
+<rect x="178" y="903" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">350.00</text>
+<rect x="278" y="903" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="378" y="903" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="478" y="903" width="112" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">350.00</text>
+<rect x="590" y="903" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="598" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">平均分攤</text>
+<rect x="690" y="903" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="698" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿二 350.00</text>
+<rect x="840" y="903" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="848" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一、阿二、阿三</text>
+<rect x="990" y="903" width="220" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="998" y="920.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="998" dy="0">阿一 116.67、阿二 116.67、阿三 116.6</tspan><tspan x="998" dy="15">6</tspan></text>
+<rect x="1210" y="903" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="903" width="110" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="1318" y="928" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">正常</text>
+<rect x="30" y="945" width="30" height="42" rx="0" fill="#e2e8f0"/>
+<text x="45" y="970" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">24</text>
+<rect x="60" y="945" width="118" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">民宿</text>
+<rect x="178" y="945" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="270" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">3000.00</text>
+<rect x="278" y="945" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="378" y="945" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="470" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">0.00</text>
+<rect x="478" y="945" width="112" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="582" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">3000.00</text>
+<rect x="590" y="945" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="598" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">比例權重</text>
+<rect x="690" y="945" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="698" y="962.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="698" dy="0">阿三 2000.00、阿四 1000.</tspan><tspan x="698" dy="15">00</tspan></text>
+<rect x="840" y="945" width="150" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="848" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一、阿二、阿三、阿四</text>
+<rect x="990" y="945" width="220" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="998" y="962.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="998" dy="0">阿一 500.00、阿二 500.00、阿三 1000.</tspan><tspan x="998" dy="15">00、阿四 1000.00</tspan></text>
+<rect x="1210" y="945" width="100" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="945" width="110" height="42" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="1318" y="970" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">正常</text>
+<rect x="30" y="987" width="30" height="14" rx="0" fill="#e2e8f0"/>
+<text x="45" y="998" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">25</text>
+<rect x="60" y="987" width="1360" height="14" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.5"/>
+<rect x="30" y="1001" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="1018.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">26</text>
+<rect x="60" y="1001" width="1360" height="27" rx="0" fill="#e6f7f5" stroke="#99e0d6" stroke-width="1"/>
+<text x="70" y="1019" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">還款紀錄</text>
+<rect x="30" y="1028" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="1045.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">27</text>
+<rect x="60" y="1028" width="118" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="1045.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">付款人</text>
+<rect x="178" y="1028" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="1045.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">收款人</text>
+<rect x="278" y="1028" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="286" y="1045.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">金額</text>
+<rect x="378" y="1028" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="386" y="1045.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">狀態</text>
+<rect x="478" y="1028" width="112" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="486" y="1045.5" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="start">建立時間</text>
+<rect x="590" y="1028" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="1028" width="150" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="1028" width="150" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="1028" width="220" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="1028" width="100" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="1028" width="110" height="27" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="1055" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="1072.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">28</text>
+<rect x="60" y="1055" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="1072.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿二</text>
+<rect x="178" y="1055" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="1072.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿三</text>
+<rect x="278" y="1055" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="1072.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">553.34</text>
+<rect x="378" y="1055" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="386" y="1072.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">已確認收到</text>
+<rect x="478" y="1055" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="486" y="1072.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">2026/05/01 12:50</text>
+<rect x="590" y="1055" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="1055" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="1055" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="1055" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="1055" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="1055" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="30" y="1082" width="30" height="27" rx="0" fill="#e2e8f0"/>
+<text x="45" y="1099.5" font-size="10" font-weight="400" fill="#64748b" text-anchor="middle">29</text>
+<rect x="60" y="1082" width="118" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="68" y="1099.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿四</text>
+<rect x="178" y="1082" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="186" y="1099.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">阿一</text>
+<rect x="278" y="1082" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="370" y="1099.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="end">330.00</text>
+<rect x="378" y="1082" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="386" y="1099.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">待確認</text>
+<rect x="478" y="1082" width="112" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<text x="486" y="1099.5" font-size="10.5" font-weight="400" fill="#0f172a" text-anchor="start">2026/05/01 12:58</text>
+<rect x="590" y="1082" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="690" y="1082" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="840" y="1082" width="150" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="990" y="1082" width="220" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1210" y="1082" width="100" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<rect x="1310" y="1082" width="110" height="27" rx="0" fill="#fff" stroke="#cbd5e1" stroke-width="0.7"/>
+<circle cx="1438" cy="272" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1438" y="276.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="1438" cy="492" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1438" y="496.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<circle cx="1438" cy="683" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1438" y="687.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<circle cx="1438" cy="820" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1438" y="824.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<circle cx="1438" cy="1014" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1438" y="1018.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="30" y="1149" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">紅點說明</text>
+<circle cx="41" cy="1171" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1175.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="60" y="1175" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">檔案層級：檔名、UTF-8 BOM、CRLF、公式防護</text>
+<circle cx="41" cy="1195" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1199.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="60" y="1199" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">摘要列：標題、重算時間、總花費、消費筆數（含未計入筆數）、尾差規則、轉帳演算法</text>
+<circle cx="41" cy="1219" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1223.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="60" y="1223" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">每人明細：墊付、應分攤、已付出還款、已收到還款、淨額（正＝應收，負＝應付）</text>
+<circle cx="41" cy="1243" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1247.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="60" y="1247" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">建議轉帳：扣除已確認還款後的最少轉帳；沒有時寫「（無需轉帳）」</text>
+<circle cx="41" cy="1267" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1271.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="60" y="1271" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">消費明細：小計、服務費、折扣、含費折後總額、拆帳模式、付款人、參與者、分攤金額、備註、狀態（資料不完整者寫「未計入：原因」）</text>
+<circle cx="41" cy="1291" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1295.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="60" y="1295" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">還款紀錄：只有存在還款紀錄時才會輸出，含狀態與建立時間</text>
+</svg>

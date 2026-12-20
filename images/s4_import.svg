@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1240" viewBox="0 0 1280 1240" role="img" aria-labelledby="t d" font-family="'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif">
+<title id="t">匯入與備份彈窗線框圖</title>
+<desc id="d">匯入與備份彈窗：CSV 帳單匯入分頁（範例下載、虛線拖曳區、UTF-8 與 Big5 提示、欄位對應、預覽、待確認統計），以及 JSON 備份與還原分頁。</desc>
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.09"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+</defs>
+<rect x="0" y="0" width="1280" height="1240" rx="0" fill="#f1f5f9"/>
+<rect x="30" y="24" width="820" height="990" rx="26" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="50" y="44" width="40" height="40" rx="13" fill="#e6f7f5"/>
+<circle cx="70" cy="64" r="7" fill="none" stroke="#0d9488" stroke-width="2.2"/>
+<text x="104" y="60" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">匯入與備份</text>
+<text x="104" y="78" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">全部在你的瀏覽器內處理，不會上傳任何資料</text>
+<path d="M812 52 l14 14 M826 52 l-14 14" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="30" y1="100" x2="850" y2="100" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="58" y="116" width="764" height="34" rx="11" fill="#f1f5f9"/>
+<rect x="61" y="119" width="378" height="28" rx="9" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="249" y="138" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="middle">CSV 帳單匯入</text>
+<text x="631" y="138" font-size="12.5" font-weight="400" fill="#64748b" text-anchor="middle">JSON 備份與還原</text>
+<circle cx="816" cy="116" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="816" y="120.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="58" y="184" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">欄位建議：品項、金額、付款人、參與者（用「、」分隔，或填「全員」）、</text>
+<text x="58" y="202" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">備註、服務費%。</text>
+<rect x="700" y="172" width="122" height="34" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="761" y="193.32" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">⤓ 下載範例 CSV</text>
+<circle cx="820" cy="172" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="820" y="176.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="58" y="224" width="764" height="92" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="7 5"/>
+<path d="M440 258 v-18 m-7 7 l7 -8 l7 8 M428 256 v6 h24 v-6" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<text x="440" y="280" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">選擇或拖曳 .csv 檔案到這裡</text>
+<text x="440" y="300" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">支援 UTF-8 與 Excel 繁中版的 Big5 編碼，上限 2 MB</text>
+<circle cx="816" cy="228" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="816" y="232.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="58" y="340" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">bill.csv（utf-8，共 3 列資料）</text>
+<text x="58" y="364" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">欄位對應（可手動調整）</text>
+<text x="58" y="386" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">品項</text>
+<rect x="58" y="392" width="248" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="68" y="412.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">品項</text>
+<text x="292" y="412" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<text x="316" y="386" font-size="11" font-weight="400" fill="#e11d48" text-anchor="start">金額 *</text>
+<rect x="316" y="392" width="248" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="326" y="412.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">金額</text>
+<text x="550" y="412" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<text x="574" y="386" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">付款人</text>
+<rect x="574" y="392" width="248" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="584" y="412.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">付款人</text>
+<text x="808" y="412" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<text x="58" y="448" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">參與者</text>
+<rect x="58" y="454" width="248" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="68" y="474.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">參與者</text>
+<text x="292" y="474" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<text x="316" y="448" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">備註</text>
+<rect x="316" y="454" width="248" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="326" y="474.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">備註</text>
+<text x="550" y="474" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<text x="574" y="448" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">服務費%</text>
+<rect x="574" y="454" width="248" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="584" y="474.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">服務費%</text>
+<text x="808" y="474" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<circle cx="816" cy="384" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="816" y="388.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="66" y="525" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">品項</text>
+<text x="193" y="525" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">金額</text>
+<text x="320" y="525" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">付款人</text>
+<text x="447" y="525" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">參與者</text>
+<text x="574" y="525" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">備註</text>
+<text x="701" y="525" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">服務費%</text>
+<line x1="58" y1="534" x2="820" y2="534" stroke="#cbd5e1" stroke-width="1"/>
+<text x="66" y="550.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">早餐, 蛋餅</text>
+<text x="193" y="550.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">120</text>
+<text x="320" y="550.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">阿一</text>
+<text x="447" y="550.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">全員</text>
+<text x="574" y="550.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start"></text>
+<text x="701" y="550.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start"></text>
+<line x1="58" y1="560" x2="820" y2="560" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="576.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">宵夜</text>
+<text x="193" y="576.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">80</text>
+<text x="320" y="576.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">阿呆</text>
+<text x="447" y="576.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">阿一、阿二</text>
+<text x="574" y="576.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start"></text>
+<text x="701" y="576.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start"></text>
+<line x1="58" y1="586" x2="820" y2="586" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66" y="602.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">飲料</text>
+<text x="193" y="602.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">abc</text>
+<text x="320" y="602.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">阿二</text>
+<text x="447" y="602.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start">阿二</text>
+<text x="574" y="602.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start"></text>
+<text x="701" y="602.96" font-size="11" font-weight="400" fill="#334155" text-anchor="start"></text>
+<line x1="58" y1="612" x2="820" y2="612" stroke="#e2e8f0" stroke-width="1"/>
+<text x="58" y="628" font-size="10.5" font-weight="400" fill="#94a3b8" text-anchor="start">以上為前 3 列預覽</text>
+<circle cx="816" cy="542" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="816" y="546.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<rect x="58" y="646" width="764" height="204" rx="16" fill="#f8fafc"/>
+<text x="74" y="672" font-size="13" font-weight="700" fill="#334155" text-anchor="start">可直接匯入 1 筆，待確認 2 筆</text>
+<circle cx="816" cy="650" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="816" y="654.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="74" y="702" font-size="13" font-weight="700" fill="#0d9488" text-anchor="start">✓</text>
+<text x="96" y="702" font-size="12" font-weight="400" fill="#334155" text-anchor="start">第 2 列　早餐, 蛋餅</text>
+<text x="226.79999999999998" y="702" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">$120</text>
+<text x="74" y="740" font-size="13" font-weight="700" fill="#d97706" text-anchor="start">⚠</text>
+<text x="96" y="740" font-size="12" font-weight="400" fill="#334155" text-anchor="start">第 3 列　宵夜</text>
+<text x="188.88" y="740" font-size="11.5" font-weight="400" fill="#92400e" text-anchor="start">找不到成員：阿呆</text>
+<text x="74" y="778" font-size="13" font-weight="700" fill="#d97706" text-anchor="start">⚠</text>
+<text x="96" y="778" font-size="12" font-weight="400" fill="#334155" text-anchor="start">第 4 列　飲料</text>
+<text x="188.88" y="778" font-size="11.5" font-weight="400" fill="#92400e" text-anchor="start">金額「abc」無法辨識或不合理（需為 0 到 10,000,000 之間的數字）</text>
+<text x="74" y="836" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">待確認的列不會中斷匯入，會放進主畫面上方的「待確認」清單，讓你逐筆修正、忽略或復原。</text>
+<rect x="624" y="868" width="198" height="38" rx="10" fill="#0d9488"/>
+<text x="723" y="891.5" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle">匯入 1 筆，2 筆加入待確認</text>
+<circle cx="818" cy="868" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="818" y="872.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<line x1="30" y1="958" x2="850" y2="958" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="775" y="972" width="51" height="32" rx="10" fill="#f1f5f9"/>
+<text x="800.5" y="992.5" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">關閉</text>
+<text x="880" y="40" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="start">切換到「JSON 備份與還原」分頁後：</text>
+<path d="M631 150 C 631 184, 870 50, 876 52" fill="none" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<rect x="880" y="64" width="370" height="760" rx="18" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<text x="900" y="96" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">匯出完整備份</text>
+<text x="900" y="118" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start"><tspan x="900" dy="0">把目前所有資料（成員、消費、還款、設定、待確認事項）存成 </tspan><tspan x="900" dy="18">JSON，含版本與匯出時間。</tspan></text>
+<rect x="900" y="168" width="150" height="34" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="975" y="189.32" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle">下載 JSON 備份</text>
+<circle cx="1056" cy="168" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1056" y="172.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<line x1="900" y1="224" x2="1230" y2="224" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="900" y="254" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">從備份還原</text>
+<text x="900" y="276" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start"><tspan x="900" dy="0">還原會覆蓋目前所有資料。覆蓋前會先驗證格式，並把目前資料</tspan><tspan x="900" dy="18">另存一份在瀏覽器中作為保險。</tspan></text>
+<rect x="900" y="330" width="330" height="84" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="7 5"/>
+<text x="1065" y="366" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">選擇或拖曳 .json 備份檔到這裡</text>
+<text x="1065" y="386" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">可還原本程式匯出的備份，也接受舊版 v1 資料</text>
+<rect x="900" y="430" width="330" height="150" rx="16" fill="#f8fafc"/>
+<text x="914" y="456" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">✓ ok.json 驗證通過</text>
+<text x="914" y="480" font-size="11" font-weight="400" fill="#334155" text-anchor="start"><tspan x="914" dy="0">活動：週末花蓮小旅行</tspan><tspan x="914" dy="18">4 位成員、3 筆消費、2 筆還款、0 筆待確認</tspan><tspan x="914" dy="18">備份格式：v2，匯出時間：2026/05/01 14:30</tspan></text>
+<rect x="914" y="540" width="180" height="30" rx="10" fill="#fff" stroke="#fecdd3" stroke-width="1"/>
+<text x="1004" y="559.14" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="middle">覆蓋目前資料並還原</text>
+<circle cx="1224" cy="440" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1224" y="444.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<rect x="900" y="604" width="330" height="190" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<text x="918" y="634" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">確定要覆蓋目前資料？</text>
+<text x="918" y="656" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start"><tspan x="918" dy="0">目前的資料會被「ok.json」取代。這個動作無法在畫面上復原，</tspan><tspan x="918" dy="16">但還原前會自動把目前資料另存在瀏覽器的</tspan><tspan x="918" dy="16">split-helper:pre-restore。</tspan></text>
+<rect x="1069" y="750" width="49" height="30" rx="10" fill="#f1f5f9"/>
+<text x="1093.5" y="769.14" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle">取消</text>
+<rect x="1126" y="750" width="84" height="30" rx="10" fill="#fff" stroke="#fecdd3" stroke-width="1"/>
+<text x="1168" y="769.14" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="middle">覆蓋並還原</text>
+<circle cx="1224" cy="614" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1224" y="618.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<text x="30" y="1054" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">紅點說明</text>
+<circle cx="41" cy="1076" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1080.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="60" y="1080" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">兩個分頁：CSV 帳單匯入、JSON 備份與還原</text>
+<circle cx="41" cy="1100" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1104.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="60" y="1104" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">下載範例 CSV（有成員時會用現有成員名稱，可直接匯入）</text>
+<circle cx="41" cy="1124" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1128.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="60" y="1128" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">虛線拖曳區：檢查副檔名、空檔、大小；UTF-8 失敗時自動改用 Big5 解碼</text>
+<circle cx="41" cy="1148" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1152.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="60" y="1152" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">欄位對應：自動辨識標題，可手動改選；「金額」必選</text>
+<circle cx="41" cy="1172" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1176.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="60" y="1176" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">前 3 列預覽</text>
+<circle cx="661" cy="1076" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="661" y="1080.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="680" y="1080" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">逐列檢查結果：可直接匯入 N 筆、待確認 M 筆（含原因）</text>
+<circle cx="661" cy="1100" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="661" y="1104.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="680" y="1104" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">匯入按鈕：可匯入的直接新增，問題列存入 pendingIssues</text>
+<circle cx="661" cy="1124" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="661" y="1128.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="680" y="1128" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">匯出 JSON 備份（含 schemaVersion 與 exportedAt）</text>
+<circle cx="661" cy="1148" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="661" y="1152.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<text x="680" y="1152" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">還原前先驗證格式並顯示摘要</text>
+<circle cx="661" cy="1172" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="661" y="1176.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<text x="680" y="1176" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">覆蓋確認：確認後才覆蓋，並先把舊資料存到 split-helper:pre-restore</text>
+</svg>

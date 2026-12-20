@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="t d" font-family="'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif">
+<title id="t">待確認橫幅與待確認處理彈窗線框圖</title>
+<desc id="d">上方為淺黃色待確認橫幅（以後再說、現在處理），下方為待確認事項彈窗：修正匯入資料、未知成員處理、忽略、復原，以及未計入結算的消費與警告。</desc>
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.09"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+</defs>
+<rect x="0" y="0" width="1200" height="1500" rx="0" fill="#f1f5f9"/>
+<text x="30" y="36" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">A. 主畫面上方的待確認橫幅（非阻塞）</text>
+<rect x="30" y="56" width="1140" height="60" rx="20" fill="#fff" opacity="0.7"/>
+<rect x="44" y="66" width="40" height="40" rx="13" fill="#0f766e"/>
+<text x="98" y="82" font-size="10.5" font-weight="400" fill="#0f766e" text-anchor="start">揪團分帳小幫手</text>
+<text x="98" y="104" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">週末花蓮小旅行</text>
+<rect x="30" y="132" width="1140" height="58" rx="18" fill="#fef3c7" stroke="#fcd34d" stroke-width="1"/>
+<path d="M60 148 l11 20 h-22 z" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+<text x="60" y="164" font-size="11" font-weight="800" fill="#d97706" text-anchor="middle">!</text>
+<text x="86" y="166" font-size="13" font-weight="400" fill="#78350f" text-anchor="start">2 筆匯入資料待確認、1 筆消費因資料不完整未計入結算。其他功能仍可正常使用。</text>
+<rect x="1078" y="144" width="74" height="34" rx="10" fill="#f59e0b"/>
+<text x="1115" y="165.32" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">現在處理</text>
+<text x="1027" y="166" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">以後再說</text>
+<circle cx="32" cy="134" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="32" y="138.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="984" cy="140" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="984" y="144.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<circle cx="1148" cy="140" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1148" y="144.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="30" y="222" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">「以後再說」只會暫時收合；當待處理項目改變（例如又匯入新資料）時，橫幅會再次出現。</text>
+<text x="30" y="300" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">B. 按「現在處理」後的待確認事項彈窗</text>
+<rect x="100" y="316" width="1000" height="1010" rx="26" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="120" y="336" width="40" height="40" rx="13" fill="#e6f7f5"/>
+<circle cx="140" cy="356" r="7" fill="none" stroke="#0d9488" stroke-width="2.2"/>
+<text x="174" y="352" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">待確認事項</text>
+<text x="174" y="370" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">處理或忽略都不會影響其他記帳功能</text>
+<path d="M1062 344 l14 14 M1076 344 l-14 14" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="100" y1="392" x2="1100" y2="392" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="128" y="428" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">匯入待確認（2）</text>
+<rect x="128" y="442" width="944" height="404" rx="18" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="146" y="470" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">CSV 第 3 列</text>
+<rect x="228" y="456" width="56" height="18" rx="9" fill="#fef3c7"/>
+<text x="256" y="468.5" font-size="10.5" font-weight="600" fill="#92400e" text-anchor="middle">未知成員</text>
+<circle cx="318" cy="464" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="318" y="468.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="146" y="494" font-size="11.5" font-weight="400" fill="#92400e" text-anchor="start">• 找不到成員：阿呆</text>
+<text x="146" y="524" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">項目名稱</text>
+<rect x="146" y="530" width="470" height="34" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="156" y="551.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">宵夜</text>
+<text x="632" y="524" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">小計（元）</text>
+<rect x="632" y="530" width="260" height="34" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="642" y="551.5" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start">80</text>
+<text x="908" y="524" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">服務費 %</text>
+<rect x="908" y="530" width="146" height="34" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="146" y="594" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">未知成員處理</text>
+<text x="146" y="620" font-size="13" font-weight="700" fill="#334155" text-anchor="start">「阿呆」</text>
+<rect x="228" y="602" width="250" height="32" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="238" y="622.5" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="start">請選擇…</text>
+<text x="464" y="622" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="middle">▾</text>
+<rect x="508" y="596" width="330" height="118" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<text x="522" y="620" font-size="11.5" font-weight="700" fill="#0f766e" text-anchor="start">新增為新成員</text>
+<text x="522" y="644" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">對應到「阿一」（記住為別名）</text>
+<text x="522" y="668" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">對應到「阿二」（記住為別名）</text>
+<text x="522" y="692" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">對應到「阿三」（記住為別名）</text>
+<circle cx="848" cy="600" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="848" y="604.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="146" y="668" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">分攤者（平均分攤）</text>
+<rect x="146" y="676" width="65" height="28" rx="14" fill="#e6f7f5" stroke="#5eead4" stroke-width="1"/>
+<circle cx="160" cy="690" r="10" fill="#6366f1"/>
+<text x="160" y="693.6" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="174" y="694.5" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="start">阿一</text>
+<rect x="219" y="676" width="65" height="28" rx="14" fill="#e6f7f5" stroke="#5eead4" stroke-width="1"/>
+<circle cx="233" cy="690" r="10" fill="#0ea5e9"/>
+<text x="233" y="693.6" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="247" y="694.5" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="start">阿二</text>
+<rect x="292" y="676" width="65" height="28" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="306" cy="690" r="10" fill="#cbd5e1"/>
+<text x="306" y="694" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="320" y="694.5" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="start">阿三</text>
+<rect x="365" y="676" width="65" height="28" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="379" cy="690" r="10" fill="#cbd5e1"/>
+<text x="379" y="694" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">阿</text>
+<text x="393" y="694.5" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="start">阿四</text>
+<text x="146" y="732" font-size="11" font-weight="600" fill="#64748b" text-anchor="start">備註</text>
+<rect x="146" y="738" width="908" height="30" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="146" y="794" font-size="11.5" font-weight="400" fill="#e11d48" text-anchor="start">• 請為「阿呆」選擇要對應既有成員、新增成員或略過</text>
+<rect x="937" y="802" width="117" height="30" rx="10" fill="#0d9488"/>
+<text x="995.5" y="821.14" font-size="11.5" font-weight="600" fill="#fff" text-anchor="middle">確認修正並新增</text>
+<rect x="845" y="802" width="82" height="30" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="886" y="821.14" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="middle">忽略此列</text>
+<circle cx="1054" cy="802" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1054" y="806.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<rect x="128" y="860" width="944" height="106" rx="18" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="146" y="888" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">CSV 第 4 列</text>
+<rect x="228" y="874" width="56" height="18" rx="9" fill="#fef3c7"/>
+<text x="256" y="886.5" font-size="10.5" font-weight="600" fill="#92400e" text-anchor="middle">金額異常</text>
+<text x="146" y="912" font-size="11.5" font-weight="400" fill="#92400e" text-anchor="start">• 金額「abc」無法辨識或不合理（需為 0 到 10,000,000 之間的數字）</text>
+<text x="146" y="944" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">項目：飲料　付款人：阿二　金額欄位為空，請輸入後再按「確認修正並新增」</text>
+<text x="128" y="996" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">未計入結算的消費（1）</text>
+<rect x="128" y="1010" width="944" height="62" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="144" y="1036" font-size="13" font-weight="600" fill="#334155" text-anchor="start">壞帳  $0</text>
+<text x="144" y="1056" font-size="11" font-weight="400" fill="#92400e" text-anchor="start">小計必須大於 0；請選擇付款人</text>
+<rect x="986" y="1026" width="70" height="30" rx="10" fill="#fff" stroke="#99e0d6" stroke-width="1"/>
+<text x="1021" y="1045.14" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="middle">✎ 修正</text>
+<circle cx="1066" cy="1014" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1066" y="1018.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="128" y="1102" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">警告（1）</text>
+<text x="128" y="1126" font-size="12" font-weight="400" fill="#92400e" text-anchor="start">⚠ 阿二 的已確認還款超過原本的應付（或應收）金額，目前淨額 +$10，請檢查還款紀錄</text>
+<text x="128" y="1166" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">已忽略／已處理（2）</text>
+<rect x="128" y="1180" width="944" height="34" rx="12" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="142" y="1202" font-size="12" font-weight="400" fill="#334155" text-anchor="start">第 5 列　早餐, 蛋餅</text>
+<text x="1058" y="1202" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="end">↶ 復原（刪除該筆消費）</text>
+<rect x="832.66" y="1188" width="77" height="18" rx="9" fill="#e6f7f5"/>
+<text x="871.16" y="1200.5" font-size="10.5" font-weight="600" fill="#0f766e" text-anchor="middle">已新增為消費</text>
+<rect x="128" y="1222" width="944" height="34" rx="12" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="142" y="1244" font-size="12" font-weight="400" fill="#334155" text-anchor="start">第 6 列　捷運</text>
+<text x="1058" y="1244" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="end">↶ 復原</text>
+<rect x="955.66" y="1230" width="46" height="18" rx="9" fill="#f1f5f9"/>
+<text x="978.66" y="1242.5" font-size="10.5" font-weight="600" fill="#475569" text-anchor="middle">已忽略</text>
+<circle cx="1068" cy="1176" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="1068" y="1180.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<line x1="100" y1="1270" x2="1100" y2="1270" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="1025" y="1284" width="51" height="32" rx="10" fill="#f1f5f9"/>
+<text x="1050.5" y="1304.5" font-size="12.5" font-weight="600" fill="#334155" text-anchor="middle">關閉</text>
+<text x="30" y="1362" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">紅點說明</text>
+<circle cx="41" cy="1384" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1388.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="60" y="1388" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">淺黃色橫幅：有待確認匯入、被略過的消費或警告時顯示</text>
+<circle cx="41" cy="1408" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1412.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="60" y="1412" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">以後再說：暫時收合，不影響其他功能</text>
+<circle cx="41" cy="1432" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1436.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="60" y="1436" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">現在處理：開啟待確認事項彈窗</text>
+<circle cx="41" cy="1456" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="41" y="1460.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="60" y="1460" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">原因標籤：未知成員、缺付款人、缺參與者、金額異常、服務費待確認</text>
+<circle cx="601" cy="1384" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="601" y="1388.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="620" y="1388" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">未知成員處理：新增為新成員，或對應到既有成員並記住為別名</text>
+<circle cx="601" cy="1408" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="601" y="1412.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="620" y="1412" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">確認修正並新增／忽略此列</text>
+<circle cx="601" cy="1432" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="601" y="1436.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="620" y="1436" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">未計入結算的消費：顯示原因並可直接前往編輯</text>
+<circle cx="601" cy="1456" r="11" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+<text x="601" y="1460.2" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="620" y="1460" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">已忽略／已處理：可「復原」（已處理者會一併刪除新增的消費）</text>
+</svg>

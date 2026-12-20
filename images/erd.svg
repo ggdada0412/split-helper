@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="930" viewBox="0 0 1660 930" role="img" aria-labelledby="t d" font-family="'Noto Sans TC', 'Microsoft JhengHei', 'PingFang TC', sans-serif">
+<title id="t">概念 ERD：揪團分帳小幫手 v2</title>
+<desc id="d">以 split-helper:v2 的資料結構整理的概念實體關聯圖。藍色標題為一般實體，青色標題為組合實體，灰色虛線為預留或衍生實體。</desc>
+<defs>
+<filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.09"/></filter>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#475569" stroke-width="1.5"/></marker>
+</defs>
+<rect x="0" y="0" width="1660" height="930" rx="0" fill="#f1f5f9"/>
+<text x="30" y="36" font-size="20" font-weight="700" fill="#0f172a" text-anchor="start">概念 ERD（split-helper:v2 資料結構）</text>
+<text x="30" y="56" font-size="12" font-weight="400" fill="#64748b" text-anchor="start">實際儲存是單一 JSON（LocalStorage）；此圖把巢狀陣列與物件還原成實體與關聯，欄位名稱與程式碼一致，金額單位為「元」。</text>
+<rect x="30" y="80" width="280" height="86" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 4" filter="url(#sh)"/>
+<path d="M30 114 L30 92 Q30 80 42 80 L298 80 Q310 80 310 92 L310 114 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="42" y="102" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">USER</text>
+<text x="298" y="102" font-size="11" font-weight="700" fill="#fff" text-anchor="end">〈預留〉</text>
+<text x="40" y="133" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="82" y="133" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">userId</text>
+<text x="300" y="133" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">使用者識別</text>
+<rect x="31" y="140" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="82" y="155" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">name</text>
+<text x="300" y="155" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">使用者名稱</text>
+<rect x="390" y="80" width="280" height="108" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 4" filter="url(#sh)"/>
+<path d="M390 114 L390 92 Q390 80 402 80 L658 80 Q670 80 670 92 L670 114 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="402" y="102" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">ACTIVITY_PERMISSION</text>
+<text x="658" y="102" font-size="11" font-weight="700" fill="#fff" text-anchor="end">〈預留〉</text>
+<text x="400" y="133" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="442" y="133" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">userId</text>
+<text x="660" y="133" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">使用者</text>
+<rect x="391" y="140" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="400" y="155" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="442" y="155" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="660" y="155" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<text x="442" y="177" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">role</text>
+<text x="660" y="177" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">角色（擁有者／成員）</text>
+<rect x="750" y="80" width="280" height="108" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M750 114 L750 92 Q750 80 762 80 L1018 80 Q1030 80 1030 92 L1030 114 Z" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="762" y="102" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">ACTIVITY</text>
+<text x="760" y="133" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="802" y="133" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="1020" y="133" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動識別（概念鍵）</text>
+<rect x="751" y="140" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="802" y="155" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">title</text>
+<text x="1020" y="155" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動標題（≤ 40 字）</text>
+<text x="802" y="177" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">schemaVersion</text>
+<text x="1020" y="177" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">資料版本（= 2）</text>
+<rect x="1110" y="80" width="280" height="174" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 4" filter="url(#sh)"/>
+<path d="M1110 114 L1110 92 Q1110 80 1122 80 L1378 80 Q1390 80 1390 92 L1390 114 Z" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="1122" y="102" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">SETTLEMENT_REPORT</text>
+<text x="1378" y="102" font-size="11" font-weight="700" fill="#fff" text-anchor="end">〈衍生〉</text>
+<text x="1120" y="133" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="1162" y="133" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">reportId</text>
+<text x="1380" y="133" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">報表（概念鍵）</text>
+<rect x="1111" y="140" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1120" y="155" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="1162" y="155" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="1380" y="155" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<text x="1162" y="177" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">generatedAt</text>
+<text x="1380" y="177" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">重算時間</text>
+<rect x="1111" y="184" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1162" y="199" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">totalCents</text>
+<text x="1380" y="199" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">總花費（分）</text>
+<text x="1162" y="221" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">plan.method</text>
+<text x="1380" y="221" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">exact|greedy|none</text>
+<rect x="1111" y="228" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1162" y="243" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">counts.skipped</text>
+<text x="1380" y="243" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">未計入筆數</text>
+<rect x="30" y="315" width="280" height="130" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M30 349 L30 327 Q30 315 42 315 L298 315 Q310 315 310 327 L310 349 Z" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="42" y="337" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">SETTING</text>
+<text x="40" y="368" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="82" y="368" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="300" y="368" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<rect x="31" y="375" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="82" y="390" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">remainderRule</text>
+<text x="300" y="390" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">first|payer|largest</text>
+<text x="82" y="412" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">theme</text>
+<text x="300" y="412" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">light|dark</text>
+<rect x="31" y="419" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="82" y="434" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">devMode</text>
+<text x="300" y="434" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">開發者模式</text>
+<rect x="360" y="315" width="280" height="218" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M360 349 L360 327 Q360 315 372 315 L628 315 Q640 315 640 327 L640 349 Z" fill="#0d9488" stroke="#0d9488" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="372" y="337" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">REPAYMENT</text>
+<text x="370" y="368" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="412" y="368" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="630" y="368" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">UUID</text>
+<rect x="361" y="375" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="370" y="390" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="412" y="390" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="630" y="390" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<text x="370" y="412" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="412" y="412" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">fromId</text>
+<text x="630" y="412" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">付款方成員</text>
+<rect x="361" y="419" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="370" y="434" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="412" y="434" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">toId</text>
+<text x="630" y="434" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">收款方成員</text>
+<text x="412" y="456" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">amount</text>
+<text x="630" y="456" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">金額（元）</text>
+<rect x="361" y="463" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="412" y="478" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">status</text>
+<text x="630" y="478" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">pending|confirmed</text>
+<text x="412" y="500" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">createdAt</text>
+<text x="630" y="500" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">建立時間</text>
+<rect x="361" y="507" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="412" y="522" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">confirmedAt</text>
+<text x="630" y="522" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">確認收到時間</text>
+<rect x="690" y="315" width="280" height="130" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M690 349 L690 327 Q690 315 702 315 L958 315 Q970 315 970 327 L970 349 Z" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="702" y="337" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">MEMBER</text>
+<text x="700" y="368" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="742" y="368" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="960" y="368" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">UUID</text>
+<rect x="691" y="375" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="700" y="390" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="742" y="390" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="960" y="390" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<text x="742" y="412" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">name</text>
+<text x="960" y="412" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">名稱（≤ 20 字、不可重複）</text>
+<rect x="691" y="419" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="742" y="434" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">color</text>
+<text x="960" y="434" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">色盤索引 0–9</text>
+<rect x="1020" y="315" width="280" height="262" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M1020 349 L1020 327 Q1020 315 1032 315 L1288 315 Q1300 315 1300 327 L1300 349 Z" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="1032" y="337" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">EXPENSE</text>
+<text x="1030" y="368" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="1072" y="368" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1290" y="368" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">UUID</text>
+<rect x="1021" y="375" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1030" y="390" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="1072" y="390" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="1290" y="390" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<text x="1072" y="412" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">title</text>
+<text x="1290" y="412" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">品項（≤ 40 字）</text>
+<rect x="1021" y="419" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1072" y="434" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">amount</text>
+<text x="1290" y="434" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">小計（元）</text>
+<text x="1072" y="456" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">splitMode</text>
+<text x="1290" y="456" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">equal|exact|weight</text>
+<rect x="1021" y="463" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1072" y="478" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">feeRate</text>
+<text x="1290" y="478" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">服務費／稅金（%）</text>
+<text x="1072" y="500" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">discount</text>
+<text x="1290" y="500" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">折扣（元）</text>
+<rect x="1021" y="507" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1072" y="522" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">note</text>
+<text x="1290" y="522" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">備註（選填）</text>
+<text x="1072" y="544" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">createdAt</text>
+<text x="1290" y="544" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">建立時間</text>
+<rect x="1021" y="551" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1072" y="566" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">updatedAt</text>
+<text x="1290" y="566" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">更新時間</text>
+<rect x="1350" y="315" width="280" height="262" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M1350 349 L1350 327 Q1350 315 1362 315 L1618 315 Q1630 315 1630 327 L1630 349 Z" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="1362" y="337" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">PENDING_ISSUE</text>
+<text x="1360" y="368" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="1402" y="368" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1620" y="368" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">UUID</text>
+<rect x="1351" y="375" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1360" y="390" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="1402" y="390" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">activityId</text>
+<text x="1620" y="390" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">活動</text>
+<text x="1360" y="412" font-size="9.5" font-weight="800" fill="#6d28d9" text-anchor="start">FK</text>
+<text x="1402" y="412" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">resolvedExpenseId</text>
+<text x="1620" y="412" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">轉成的消費（可空）</text>
+<rect x="1351" y="419" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1402" y="434" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">source</text>
+<text x="1620" y="434" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">csv|check</text>
+<text x="1402" y="456" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">row</text>
+<text x="1620" y="456" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">CSV 列號</text>
+<rect x="1351" y="463" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1402" y="478" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">status</text>
+<text x="1620" y="478" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">open|ignored|resolved</text>
+<text x="1402" y="500" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">reasons</text>
+<text x="1620" y="500" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">原因（JSON 陣列）</text>
+<rect x="1351" y="507" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1402" y="522" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">draft</text>
+<text x="1620" y="522" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">草稿（JSON）</text>
+<text x="1402" y="544" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">createdAt</text>
+<text x="1620" y="544" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">建立時間</text>
+<rect x="1351" y="551" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1402" y="566" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">resolvedAt</text>
+<text x="1620" y="566" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">處理時間</text>
+<rect x="360" y="660" width="280" height="86" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M360 694 L360 672 Q360 660 372 660 L628 660 Q640 660 640 672 L640 694 Z" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="372" y="682" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">MEMBER_ALIAS</text>
+<text x="370" y="713" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="412" y="713" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">memberId</text>
+<text x="630" y="713" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">成員</text>
+<rect x="361" y="720" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="370" y="735" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK</text>
+<text x="412" y="735" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">alias</text>
+<text x="630" y="735" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">別名（CSV 匯入對應）</text>
+<rect x="690" y="660" width="280" height="108" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M690 694 L690 672 Q690 660 702 660 L958 660 Q970 660 970 672 L970 694 Z" fill="#0d9488" stroke="#0d9488" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="702" y="682" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">EXPENSE_PAYER</text>
+<text x="700" y="713" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="742" y="713" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">expenseId</text>
+<text x="960" y="713" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">消費</text>
+<rect x="691" y="720" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="700" y="735" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="742" y="735" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">memberId</text>
+<text x="960" y="735" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">付款人</text>
+<text x="742" y="757" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">amount</text>
+<text x="960" y="757" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">墊付金額（元）</text>
+<rect x="1020" y="660" width="280" height="130" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1" filter="url(#sh)"/>
+<path d="M1020 694 L1020 672 Q1020 660 1032 660 L1288 660 Q1300 660 1300 672 L1300 694 Z" fill="#0d9488" stroke="#0d9488" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="1032" y="682" font-size="13" font-weight="700" fill="#fff" text-anchor="start" font-family="Consolas, 'Courier New', monospace">EXPENSE_SPLIT</text>
+<text x="1030" y="713" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="1072" y="713" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">expenseId</text>
+<text x="1290" y="713" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">消費</text>
+<rect x="1021" y="720" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1030" y="735" font-size="9.5" font-weight="800" fill="#b45309" text-anchor="start">PK,FK</text>
+<text x="1072" y="735" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">memberId</text>
+<text x="1290" y="735" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">分攤者</text>
+<text x="1072" y="757" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">weight</text>
+<text x="1290" y="757" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">權重（weight 模式）</text>
+<rect x="1021" y="764" width="278" height="22" rx="0" fill="#f8fafc"/>
+<text x="1072" y="779" font-size="11.5" font-weight="500" fill="#0f172a" text-anchor="start" font-family="Consolas, 'Courier New', monospace">exactAmount</text>
+<text x="1290" y="779" font-size="10" font-weight="400" fill="#64748b" text-anchor="end">指定金額（元，exact）</text>
+<path d="M310 129 L390 129" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<line x1="320" y1="123" x2="320" y2="135" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="326" y1="123" x2="326" y2="135" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="376" y1="129" x2="390" y2="136" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="376" y1="129" x2="390" y2="129" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="376" y1="129" x2="390" y2="122" stroke="#94a3b8" stroke-width="1.6"/>
+<circle cx="368" cy="129" r="4.5" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M750 129 L670 151" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<line x1="741.9488849700884" y1="137.43679718703316" x2="738.7670071738359" y2="125.86633247338767" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="736.1636526132656" y1="139.02773608515943" x2="732.981774817013" y2="127.45727137151394" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="683.498875499253" y1="147.2878092377054" x2="668.1439046188527" y2="144.25056225037346" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="683.498875499253" y1="147.2878092377054" x2="670" y2="151" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="683.498875499253" y1="147.2878092377054" x2="671.8560953811473" y2="157.74943774962654" stroke="#94a3b8" stroke-width="1.6"/>
+<circle cx="691.2125186416833" cy="145.16655737353707" r="4.5" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M1030 129 L1110 151" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<line x1="1041.2329928261643" y1="125.86633247338767" x2="1038.0511150299117" y2="137.43679718703316" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="1047.018225182987" y1="127.45727137151394" x2="1043.8363473867344" y2="139.02773608515943" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="1096.501124500747" y1="147.2878092377054" x2="1108.1439046188527" y2="157.74943774962654" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="1096.501124500747" y1="147.2878092377054" x2="1110" y2="151" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="1096.501124500747" y1="147.2878092377054" x2="1111.8560953811473" y2="144.25056225037346" stroke="#94a3b8" stroke-width="1.6"/>
+<circle cx="1088.7874813583167" cy="145.16655737353707" r="4.5" fill="#fff" stroke="#94a3b8" stroke-width="1.6"/>
+<path d="M890 188 L890 280 L170 280 L170 315" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="896" y1="198" x2="884" y2="198" stroke="#475569" stroke-width="1.6"/>
+<line x1="896" y1="204" x2="884" y2="204" stroke="#475569" stroke-width="1.6"/>
+<line x1="164" y1="305" x2="176" y2="305" stroke="#475569" stroke-width="1.6"/>
+<line x1="164" y1="299" x2="176" y2="299" stroke="#475569" stroke-width="1.6"/>
+<path d="M890 188 L890 280 L830 280 L830 315" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="896" y1="198" x2="884" y2="198" stroke="#475569" stroke-width="1.6"/>
+<line x1="896" y1="204" x2="884" y2="204" stroke="#475569" stroke-width="1.6"/>
+<line x1="830" y1="301" x2="823" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="830" y1="301" x2="830" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="830" y1="301" x2="837" y2="315" stroke="#475569" stroke-width="1.6"/>
+<circle cx="830" cy="293" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M890 188 L890 280 L500 280 L500 315" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="896" y1="198" x2="884" y2="198" stroke="#475569" stroke-width="1.6"/>
+<line x1="896" y1="204" x2="884" y2="204" stroke="#475569" stroke-width="1.6"/>
+<line x1="500" y1="301" x2="493" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="500" y1="301" x2="500" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="500" y1="301" x2="507" y2="315" stroke="#475569" stroke-width="1.6"/>
+<circle cx="500" cy="293" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M890 188 L890 280 L1160 280 L1160 315" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="896" y1="198" x2="884" y2="198" stroke="#475569" stroke-width="1.6"/>
+<line x1="896" y1="204" x2="884" y2="204" stroke="#475569" stroke-width="1.6"/>
+<line x1="1160" y1="301" x2="1153" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="1160" y1="301" x2="1160" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="1160" y1="301" x2="1167" y2="315" stroke="#475569" stroke-width="1.6"/>
+<circle cx="1160" cy="293" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M890 188 L890 280 L1490 280 L1490 315" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="896" y1="198" x2="884" y2="198" stroke="#475569" stroke-width="1.6"/>
+<line x1="896" y1="204" x2="884" y2="204" stroke="#475569" stroke-width="1.6"/>
+<line x1="1490" y1="301" x2="1483" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="1490" y1="301" x2="1490" y2="315" stroke="#475569" stroke-width="1.6"/>
+<line x1="1490" y1="301" x2="1497" y2="315" stroke="#475569" stroke-width="1.6"/>
+<circle cx="1490" cy="293" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M690 408 L640 408" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="680" y1="414" x2="680" y2="402" stroke="#475569" stroke-width="1.6"/>
+<line x1="674" y1="414" x2="674" y2="402" stroke="#475569" stroke-width="1.6"/>
+<line x1="654" y1="408" x2="640" y2="401" stroke="#475569" stroke-width="1.6"/>
+<line x1="654" y1="408" x2="640" y2="408" stroke="#475569" stroke-width="1.6"/>
+<line x1="654" y1="408" x2="640" y2="415" stroke="#475569" stroke-width="1.6"/>
+<circle cx="662" cy="408" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M690 430 L640 430" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="680" y1="436" x2="680" y2="424" stroke="#475569" stroke-width="1.6"/>
+<line x1="674" y1="436" x2="674" y2="424" stroke="#475569" stroke-width="1.6"/>
+<line x1="654" y1="430" x2="640" y2="423" stroke="#475569" stroke-width="1.6"/>
+<line x1="654" y1="430" x2="640" y2="430" stroke="#475569" stroke-width="1.6"/>
+<line x1="654" y1="430" x2="640" y2="437" stroke="#475569" stroke-width="1.6"/>
+<circle cx="662" cy="430" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M750 445 L750 620 L500 620 L500 660" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="756" y1="455" x2="744" y2="455" stroke="#475569" stroke-width="1.6"/>
+<line x1="756" y1="461" x2="744" y2="461" stroke="#475569" stroke-width="1.6"/>
+<line x1="500" y1="646" x2="493" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="500" y1="646" x2="500" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="500" y1="646" x2="507" y2="660" stroke="#475569" stroke-width="1.6"/>
+<circle cx="500" cy="638" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M870 445 L870 660" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="876" y1="455" x2="864" y2="455" stroke="#475569" stroke-width="1.6"/>
+<line x1="876" y1="461" x2="864" y2="461" stroke="#475569" stroke-width="1.6"/>
+<line x1="870" y1="646" x2="863" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="870" y1="646" x2="870" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="870" y1="646" x2="877" y2="660" stroke="#475569" stroke-width="1.6"/>
+<circle cx="870" cy="638" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M1090 577 L1090 630 L990 630 L990 731 L970 731" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="1096" y1="587" x2="1084" y2="587" stroke="#475569" stroke-width="1.6"/>
+<line x1="1096" y1="593" x2="1084" y2="593" stroke="#475569" stroke-width="1.6"/>
+<line x1="984" y1="731" x2="970" y2="724" stroke="#475569" stroke-width="1.6"/>
+<line x1="984" y1="731" x2="970" y2="731" stroke="#475569" stroke-width="1.6"/>
+<line x1="984" y1="731" x2="970" y2="738" stroke="#475569" stroke-width="1.6"/>
+<line x1="989" y1="725" x2="989" y2="737" stroke="#475569" stroke-width="1.6"/>
+<path d="M1210 577 L1210 660" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="1216" y1="587" x2="1204" y2="587" stroke="#475569" stroke-width="1.6"/>
+<line x1="1216" y1="593" x2="1204" y2="593" stroke="#475569" stroke-width="1.6"/>
+<line x1="1210" y1="646" x2="1203" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="1210" y1="646" x2="1210" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="1210" y1="646" x2="1217" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="1204" y1="641" x2="1216" y2="641" stroke="#475569" stroke-width="1.6"/>
+<path d="M930 445 L930 608 L1060 608 L1060 660" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="936" y1="455" x2="924" y2="455" stroke="#475569" stroke-width="1.6"/>
+<line x1="936" y1="461" x2="924" y2="461" stroke="#475569" stroke-width="1.6"/>
+<line x1="1060" y1="646" x2="1053" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="1060" y1="646" x2="1060" y2="660" stroke="#475569" stroke-width="1.6"/>
+<line x1="1060" y1="646" x2="1067" y2="660" stroke="#475569" stroke-width="1.6"/>
+<circle cx="1060" cy="638" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<path d="M1300 408 L1350 408" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="1310" y1="402" x2="1310" y2="414" stroke="#475569" stroke-width="1.6"/>
+<circle cx="1319" cy="408" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<line x1="1340" y1="414" x2="1340" y2="402" stroke="#475569" stroke-width="1.6"/>
+<circle cx="1331" cy="408" r="4.5" fill="#fff" stroke="#475569" stroke-width="1.6"/>
+<rect x="30" y="807" width="1600" height="84" rx="14" fill="#fff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>
+<rect x="52" y="825" width="34" height="14" rx="3" fill="#2563eb"/>
+<text x="94" y="837" font-size="12" font-weight="400" fill="#334155" text-anchor="start">一般實體</text>
+<rect x="176" y="825" width="34" height="14" rx="3" fill="#0d9488"/>
+<text x="218" y="837" font-size="12" font-weight="400" fill="#334155" text-anchor="start">組合實體（多對多或明細）</text>
+<rect x="396" y="825" width="34" height="14" rx="3" fill="#94a3b8"/>
+<text x="438" y="837" font-size="12" font-weight="400" fill="#334155" text-anchor="start">〈預留〉／〈衍生〉：虛線外框，目前不儲存</text>
+<text x="52" y="863" font-size="12" font-weight="400" fill="#334155" text-anchor="start">PK 主鍵　FK 外鍵　PK,FK 兩者兼具；一條橫線＝恰好一個、圓圈＝零、鴉爪＝多（| 一，○| 零或一，○&lt; 零或多，|&lt; 一或多）</text>
+<text x="52" y="881" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">SETTLEMENT_REPORT 由 buildReportData() 在開啟報表時即時計算，不寫入 LocalStorage；USER 與 ACTIVITY_PERMISSION 為多人協作的預留設計，程式碼尚未實作。</text>
+</svg>
